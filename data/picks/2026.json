@@ -463,6 +463,8 @@
    "theme": "Public Safety; Health & Social Services",
    "type": "Resolution",
    "action": "Adopted",
+   "doc_number": "2026-066",
+   "document": "https://www.multco.us/file/2026-066.pdf/download",
    "reviewed": true,
    "votes": {
     "Vega Pederson": "Yea"
@@ -487,7 +489,9 @@
    "theme": "Government Operations; Economic Development",
    "type": "Resolution",
    "action": "Adopted",
-   "area": "Portland"
+   "area": "Portland",
+   "doc_number": "2026-067",
+   "document": "https://www.multco.us/file/2026-067.pdf/download"
   }
  },
  "3623": {
