@@ -519,5 +519,26 @@
    "type": "Contract",
    "action": "Approved"
   }
+ },
+ "3630": {
+  "R.1": {
+   "synopsis": "Postpones indefinitely the first reading of an ordinance that would have removed the transportation special events sections (29.700 and 29.999) from County Code Chapter 29, Building Regulations. Commissioner Brim-Edwards moved to postpone; the motion passed 4–0, with Commissioner Moyer excused.",
+   "theme": "Transportation; Government Operations",
+   "type": "Ordinance",
+   "action": "Postponed indefinitely"
+  },
+  "R.2": {
+   "synopsis": "Extends the sunset date of the County's Non-Profit Limited Tax Exemption (NPLTE) to align with state statute.",
+   "theme": "Housing; Budget & Taxes",
+   "type": "Resolution",
+   "action": "Approved"
+  },
+  "R.4": {
+   "synopsis": "Approves the County's 2027 state legislative agenda.",
+   "theme": "Government Operations",
+   "type": "Other",
+   "action": "Approved",
+   "title": "Approval of the 2027 State Legislative Agenda."
+  }
  }
 }
