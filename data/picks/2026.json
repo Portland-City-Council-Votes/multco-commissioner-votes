@@ -531,7 +531,9 @@
    "synopsis": "Extends the sunset date of the County's Non-Profit Limited Tax Exemption (NPLTE) to align with state statute.",
    "theme": "Housing; Budget & Taxes",
    "type": "Resolution",
-   "action": "Approved"
+   "action": "Approved",
+   "doc_number": "2026-068",
+   "document": "https://www.multco.us/file/2026-068.pdf/download"
   },
   "R.4": {
    "synopsis": "Approves the County's 2027 state legislative agenda.",
@@ -539,6 +541,29 @@
    "type": "Other",
    "action": "Approved",
    "title": "Approval of the 2027 State Legislative Agenda."
+  }
+ },
+ "3634": {
+  "R.3": {
+   "synopsis": "Approves the County's federal legislative agenda for 2027–2029 (the 120th Congress). Chair Vega Pederson and Commissioner Singleton were excused; the vote was 3–0.",
+   "theme": "Government Operations",
+   "type": "Other",
+   "action": "Approved",
+   "title": "Approval for the 2027–2029 Federal Legislative Agenda for the 120th Congress."
+  },
+  "R.4": {
+   "synopsis": "Approves a renewed intergovernmental agreement for the Sheriff's Office to provide public safety services to the City of Troutdale, continuing them through the end of fiscal year 2030. Chair Vega Pederson and Commissioner Singleton were excused; the vote was 3–0.",
+   "theme": "Public Safety",
+   "type": "Intergovernmental agreement",
+   "area": "Troutdale",
+   "final": 0,
+   "motions": []
+  },
+  "UC.1": {
+   "synopsis": "Adopts, as a unanimous-consent item, a resolution directing that Multnomah County branding be displayed across County services, programs and structures, including services provided by contractors; the Chair and Chief Operating Officer are to develop the brand kit and rules and report back to the Board with cost estimates. Chair Vega Pederson and Commissioner Singleton were excused; the vote was 3–0.",
+   "theme": "Government Operations",
+   "type": "Resolution",
+   "action": "Adopted"
   }
  }
 }
